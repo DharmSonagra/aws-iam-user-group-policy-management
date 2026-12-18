@@ -126,23 +126,23 @@ Then add these images below:
 
 ### 1. IAM Group Creation
 
-![IAM Group](screenshots/iam-group.png)
+![IAM Group](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/iamgroup1.png)
 
 ### 2. IAM User Creation
 
-![IAM User](screenshots/iam-user.png)
+![IAM User](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/iamuser.png)
 
 ### 3. IAM User Permissions
 
-![User Permissions](screenshots/user-details.png)
+![User Permissions](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/suser%20details.png)
 
 ### 4. IAM User Login
 
-![AWS Login](screenshots/aws-login.png)
+![AWS Login](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/loged%20in%20aws.png)
 
 ### 5. S3 Bucket Creation Denied
 
-![S3 Access Denied](screenshots/bucket-denied.png)
+![S3 Access Denied](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/bucket%20not%20creating.png)
 
 ## Important Security Notes
 
