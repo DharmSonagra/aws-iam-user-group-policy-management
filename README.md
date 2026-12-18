@@ -126,23 +126,23 @@ Then add these images below:
 
 ### 1. IAM Group Creation
 
-![IAM Group](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/iamgroup1.png)
+![IAM Group](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/iamgroup1.pn)
 
 ### 2. IAM User Creation
 
-![IAM User](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/iamuser.png)
+![IAM User](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/iamuser.pn)
 
 ### 3. IAM User Permissions
 
-![User Permissions](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/suser%20details.png)
+![User Permissions](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/suser%20details.pn)
 
 ### 4. IAM User Login
 
-![AWS Login](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/loged%20in%20aws.png)
+![AWS Login](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/loged%20in%20aws.pn)
 
 ### 5. S3 Bucket Creation Denied
 
-![S3 Access Denied](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/bucket%20not%20creating.png)
+![S3 Access Denied](https://github.com/DharmSonagra/aws-iam-user-group-policy-management/blob/main/screenshots/bucket%20not%20creating.pn)
 
 ## Important Security Notes
 
